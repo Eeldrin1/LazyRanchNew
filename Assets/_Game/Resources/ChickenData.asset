@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 041b6fc888328b84e8af53284b718e3c, type: 3}
+  m_Name: ChickenData
+  m_EditorClassIdentifier: Assembly-CSharp::AnimalData
+  id: chicken
+  displayName: Tavuk
+  icon: {fileID: 0}
+  prefab: {fileID: 8346118781327698306, guid: cbc54db02612dbb4dbc078ced2434dd2, type: 3}
+  baseCost: 100
+  baseIncomePerSec: 50
+  includeInPassiveIncome: 1
+  passiveIncomePerUnit: 0.4
+  costGrowth: 1.15
+  incomeGrowth: 1.07
